@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Fondo -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M24,4 C35.05,4 44,12.95 44,24 C44,35.05 35.05,44 24,44 C12.95,44 4,35.05 4,24 C4,12.95 12.95,4 24,4 Z" />
+    
+    <!-- Lista base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,8 L38,8 L38,40 L10,40 Z" />
+    
+    <!-- Elementos de lista -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M12,12 L36,12 L36,16 L12,16 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M12,18 L36,18 L36,22 L12,22 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M12,24 L36,24 L36,28 L12,28 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M12,30 L36,30 L36,34 L12,34 Z" />
+    
+    <!-- Checkboxes -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M14,13 L16,13 L16,15 L14,15 Z" />
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M14,19 L16,19 L16,21 L14,21 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M14,25 L16,25 L16,27 L14,27 Z" />
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M14,31 L16,31 L16,33 L14,33 Z" />
+    
+    <!-- Check marks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M14.5,13.5 L15,14.5 L15.5,13.5" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M14.5,31.5 L15,32.5 L15.5,31.5" />
+</vector>

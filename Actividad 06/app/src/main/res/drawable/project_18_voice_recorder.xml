@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Cuerpo del micrófono -->
+    <path
+        android:fillColor="@android:color/darker_gray"
+        android:pathData="M12,1c-1.66,0 -3,1.34 -3,3v6c0,1.66 1.34,3 3,3s3,-1.34 3,-3V4C15,2.34 13.66,1 12,1z"/>
+    <!-- Rejilla del micrófono -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M10,5h4v1h-4V5zM10,7h4v1h-4V7zM10,9h4v1h-4V9z"/>
+    <!-- Soporte -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M12,13v3M10,16h4v1h-4V16zM8,17h8v1H8V17z"/>
+    <!-- Ondas sonoras -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@android:color/holo_green_light"
+        android:strokeWidth="1"
+        android:pathData="M6,7c0,3 2.69,5.44 6,5.44S18,10 18,7M4,7c0,4.42 3.58,8 8,8s8,-3.58 8,-8"/>
+</vector>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Fondo circular -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M24,4 C35.05,4 44,12.95 44,24 C44,35.05 35.05,44 24,44 C12.95,44 4,35.05 4,24 C4,12.95 12.95,4 24,4 Z" />
+    
+    <!-- Icono de código -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,18 L20,24 L14,30 L16,32 L24,24 L16,16 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,18 L28,24 L34,30 L32,32 L24,24 L32,16 Z" />
+    
+    <!-- Punto central -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M22,22 L26,22 L26,26 L22,26 Z" />
+</vector>

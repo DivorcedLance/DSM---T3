@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Base del reloj -->
+    <path
+        android:fillColor="@android:color/white"
+        android:strokeColor="@android:color/black"
+        android:strokeWidth="2"
+        android:pathData="M12,2C17.5,2 22,6.5 22,12s-4.5,10 -10,10S2,17.5 2,12S6.5,2 12,2z"/>
+    <!-- Marcas de horas -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M12,4v2M12,18v2M4,12h2M18,12h2"/>
+    <!-- Manecillas -->
+    <path
+        android:fillColor="@android:color/black"
+        android:strokeColor="@android:color/black"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M12,12L12,8"/>
+    <path
+        android:fillColor="@android:color/black"
+        android:strokeColor="@android:color/black"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M12,12L15,12"/>
+    <!-- Centro -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M12,11c0.55,0 1,0.45 1,1s-0.45,1 -1,1s-1,-0.45 -1,-1S11.45,11 12,11z"/>
+</vector>

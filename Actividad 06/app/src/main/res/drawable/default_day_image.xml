@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M0,0 L200,0 L200,150 L0,150 Z"/>
+    
+    <!-- Programming icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60 L80,80 L60,100 L70,110 L100,80 L70,50 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,60 L120,80 L140,100 L130,110 L100,80 L130,50 Z"/>
+    
+    <!-- Center dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,75 C105,75 109,71 109,66 C109,61 105,57 100,57 C95,57 91,61 91,66 C91,71 95,75 100,75 Z"/>
+</vector>

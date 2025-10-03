@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">30 Días de Miniproyectos</string>
+    
+    <!-- Day 1 -->
+    <string name="day_1_title">Calculadora Básica</string>
+    <string name="day_1_description">Crea una calculadora simple que realice operaciones básicas (+, -, *, /). Implementa la interfaz con botones y un display. Enfócate en el manejo de estados y validación de entrada.</string>
+    
+    <!-- Day 2 -->
+    <string name="day_2_title">Generador de Contraseñas</string>
+    <string name="day_2_description">Desarrolla una aplicación que genere contraseñas seguras. Incluye opciones para longitud, mayúsculas, números y símbolos especiales. Añade funcionalidad para copiar al clipboard.</string>
+    
+    <!-- Day 3 -->
+    <string name="day_3_title">Lista de Tareas (To-Do)</string>
+    <string name="day_3_description">Construye una app de tareas pendientes con funciones CRUD básicas. Permite agregar, marcar como completadas, editar y eliminar tareas. Guarda los datos localmente.</string>
+    
+    <!-- Day 4 -->
+    <string name="day_4_title">Conversor de Unidades</string>
+    <string name="day_4_description">Crea un conversor que maneje diferentes unidades: temperatura, peso, longitud, moneda. Implementa una interfaz intuitiva con dropdowns y conversión en tiempo real.</string>
+    
+    <!-- Day 5 -->
+    <string name="day_5_title">Temporizador Pomodoro</string>
+    <string name="day_5_description">Desarrolla un timer para la técnica Pomodoro (25 min trabajo, 5 min descanso). Incluye notificaciones, sonidos de alerta y contador de sesiones completadas.</string>
+    
+    <!-- Day 6 -->
+    <string name="day_6_title">Clima App Básica</string>
+    <string name="day_6_description">Desarrolla una app que muestre el clima actual usando una API gratuita. Incluye temperatura, descripción del clima e íconos. Permite buscar por ciudad o usar geolocalización.</string>
+    
+    <!-- Day 7 -->
+    <string name="day_7_title">Juego de Adivinanza</string>
+    <string name="day_7_description">Programa un juego donde el usuario adivine un número aleatorio entre 1-100. Proporciona pistas de "mayor" o "menor" y cuenta los intentos. Añade diferentes niveles de dificultad.</string>
+    
+    <!-- Day 8 -->
+    <string name="day_8_title">Contador de Calorías</string>
+    <string name="day_8_description">Crea una aplicación para trackear calorías diarias. Permite agregar alimentos, ver historial y establecer metas calóricas. Implementa una base de datos simple de alimentos.</string>
+    
+    <!-- Day 9 -->
+    <string name="day_9_title">Reproductor de Música</string>
+    <string name="day_9_description">Construye un reproductor básico que lea archivos de audio locales. Incluye controles de play/pause, siguiente/anterior, barra de progreso y lista de reproducción.</string>
+    
+    <!-- Day 10 -->
+    <string name="day_10_title">Generador de QR</string>
+    <string name="day_10_description">Desarrolla una app que genere códigos QR desde texto, URLs o contactos. Incluye opción para guardar la imagen del QR y compartirla. Añade funcionalidad de escaneo si es posible.</string>
+    
+    <!-- Day 11 -->
+    <string name="day_11_title">Bloc de Notas</string>
+    <string name="day_11_description">Crea un editor de texto simple con funciones básicas: crear, editar, guardar y eliminar notas. Implementa búsqueda dentro de las notas y organización por categorías o tags.</string>
+    
+    <!-- Day 12 -->
+    <string name="day_12_title">Cronómetro y Timer</string>
+    <string name="day_12_description">Desarrolla una app con cronómetro (contar hacia arriba) y timer (cuenta regresiva). Incluye función de lap times, múltiples alarmas y diferentes sonidos de notificación.</string>
+    
+    <!-- Day 13 -->
+    <string name="day_13_title">Galería de Fotos</string>
+    <string name="day_13_description">Construye una galería que muestre imágenes del dispositivo en una cuadrícula. Permite ver imágenes en pantalla completa, zoom, y organización por álbumes o fechas.</string>
+    
+    <!-- Day 14 -->
+    <string name="day_14_title">Chat Bot Simple</string>
+    <string name="day_14_description">Crea un chatbot básico con respuestas predefinidas. Implementa reconocimiento de palabras clave y respuestas contextuales. Añade personalidad y diferentes temas de conversación.</string>
+    
+    <!-- Day 15 -->
+    <string name="day_15_title">Gestor de Gastos</string>
+    <string name="day_15_description">Desarrolla una app para trackear gastos personales. Categoriza gastos, muestra gráficos de spending, establece presupuestos mensuales y genera reportes básicos.</string>
+    
+    <!-- Day 16 -->
+    <string name="day_16_title">URL Shortener</string>
+    <string name="day_16_description">Crea un acortador de URLs como bit.ly. Genera códigos únicos para URLs largas, almacena el mapeo y permite redirección. Incluye estadísticas básicas de clicks.</string>
+    
+    <!-- Day 17 -->
+    <string name="day_17_title">Juego de Memoria</string>
+    <string name="day_17_description">Desarrolla el clásico juego de memoria con cartas boca abajo. Implementa diferentes niveles de dificultad, puntuación basada en tiempo y movimientos, y efectos visuales atractivos.</string>
+    
+    <!-- Day 18 -->
+    <string name="day_18_title">Dashboard Personal</string>
+    <string name="day_18_description">Construye un dashboard que muestre información personal: clima, noticias, calendario, tareas pendientes. Diseña widgets personalizables y actualización automática de datos.</string>
+    
+    <!-- Day 19 -->
+    <string name="day_19_title">Escáner de Documentos</string>
+    <string name="day_19_description">Crea una app que use la cámara para escanear documentos. Implementa detección de bordes, ajuste de perspectiva, filtros B/N y exportación a PDF.</string>
+    
+    <!-- Day 20 -->
+    <string name="day_20_title">Traductor de Texto</string>
+    <string name="day_20_description">Desarrolla una app de traducción usando APIs gratuitas. Incluye detección automática de idioma, historial de traducciones, y función de texto a voz para pronunciación.</string>
+    
+    <!-- Day 21 -->
+    <string name="day_21_title">Juego de Ahorcado</string>
+    <string name="day_21_description">Implementa el clásico juego del ahorcado. Incluye diferentes categorías de palabras, pistas opcionales, animaciones del dibujo y sistema de puntuación basado en dificultad.</string>
+    
+    <!-- Day 22 -->
+    <string name="day_22_title">Monitor de Salud</string>
+    <string name="day_22_description">Crea una app que trackee pasos, agua consumida, horas de sueño y peso. Visualiza progreso con gráficos, establece metas diarias y envía recordatorios saludables.</string>
+    
+    <!-- Day 23 -->
+    <string name="day_23_title">Organizador de Recetas</string>
+    <string name="day_23_description">Desarrolla una app para guardar y organizar recetas de cocina. Incluye categorías, tiempo de preparación, ingredientes, y función de búsqueda por ingredientes disponibles.</string>
+    
+    <!-- Day 24 -->
+    <string name="day_24_title">Cliente de Noticias</string>
+    <string name="day_24_description">Construye un lector de noticias usando RSS feeds o APIs de noticias. Implementa diferentes fuentes, categorización, modo offline y función de favoritos.</string>
+    
+    <!-- Day 25 -->
+    <string name="day_25_title">Juego de Tetris Básico</string>
+    <string name="day_25_description">Crea una versión simplificada de Tetris. Implementa la grilla, las piezas básicas, rotación, detección de líneas completas y sistema de puntuación incremental.</string>
+    
+    <!-- Day 26 -->
+    <string name="day_26_title">App de Ejercicios</string>
+    <string name="day_26_description">Desarrolla una aplicación de rutinas de ejercicio. Incluye diferentes categorías (cardio, fuerza, yoga), timers para cada ejercicio, progreso semanal y recordatorios de entrenamiento.</string>
+    
+    <!-- Day 27 -->
+    <string name="day_27_title">Conversor de Código</string>
+    <string name="day_27_description">Crea una herramienta que convierta código entre diferentes formatos: JSON a XML, CSV a JSON, texto a Base64, etc. Incluye validación de formato y preview del resultado.</string>
+    
+    <!-- Day 28 -->
+    <string name="day_28_title">Simulador de Dado</string>
+    <string name="day_28_description">Implementa un simulador de dados personalizable. Permite diferentes tipos de dados (D4, D6, D8, D20), múltiples dados simultáneos, historial de tiradas y estadísticas.</string>
+    
+    <!-- Day 29 -->
+    <string name="day_29_title">Agenda de Contactos</string>
+    <string name="day_29_description">Construye una agenda de contactos avanzada. Incluye grupos, notas personales, recordatorios de cumpleaños, integración con redes sociales y backup en la nube.</string>
+    
+    <!-- Day 30 -->
+    <string name="day_30_title">Portfolio Personal</string>
+    <string name="day_30_description">Crea una app que showcase todos tus miniproyectos del mes. Incluye capturas, descripciones técnicas, enlaces a código fuente y una sección de skills aprendidos.</string>
+</resources>

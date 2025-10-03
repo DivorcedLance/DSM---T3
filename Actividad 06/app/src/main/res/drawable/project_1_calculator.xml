@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Fondo circular -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M24,4 C35.05,4 44,12.95 44,24 C44,35.05 35.05,44 24,44 C12.95,44 4,35.05 4,24 C4,12.95 12.95,4 24,4 Z" />
+    
+    <!-- Pantalla de calculadora -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,10 L36,10 L36,38 L12,38 Z" />
+    
+    <!-- Display -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M14,12 L34,12 L34,18 L14,18 Z" />
+    
+    <!-- Números en display -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M16,14 L18,14 L18,16 L16,16 Z M20,14 L22,14 L22,16 L20,16 Z M24,14 L26,14 L26,16 L24,16 Z" />
+    
+    <!-- Botones -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M14,20 L18,20 L18,24 L14,24 Z M20,20 L24,20 L24,24 L20,24 Z M26,20 L30,20 L30,24 L26,24 Z M32,20 L34,20 L34,24 L32,24 Z" />
+    
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M14,26 L18,26 L18,30 L14,30 Z M20,26 L24,26 L24,30 L20,30 Z M26,26 L30,26 L30,30 L26,30 Z M32,26 L34,26 L34,30 L32,30 Z" />
+    
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M14,32 L18,32 L18,36 L14,36 Z M20,32 L24,32 L24,36 L20,36 Z M26,32 L30,32 L30,36 L26,36 Z M32,32 L34,32 L34,36 L32,36 Z" />
+    
+    <!-- Símbolos de operación -->
+    <path
+        android:fillColor="#FF6B00"
+        android:pathData="M33,21 L33,23 L31,23 L31,21 Z M31,21 L33,21 L33,23 L31,23 Z" />
+</vector>

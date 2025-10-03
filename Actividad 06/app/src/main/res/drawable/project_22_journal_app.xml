@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Libreta -->
+    <path
+        android:fillColor="@android:color/white"
+        android:strokeColor="@android:color/black"
+        android:strokeWidth="1"
+        android:pathData="M18,2H6C4.9,2 4,2.9 4,4v16c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2V4C20,2.9 19.1,2 18,2z"/>
+    <!-- Espiral -->
+    <path
+        android:fillColor="@android:color/darker_gray"
+        android:pathData="M5,3h1v18H5V3zM7,3h1v18H7V3z"/>
+    <!-- Líneas de texto -->
+    <path
+        android:fillColor="@android:color/holo_blue_light"
+        android:pathData="M9,6h8v1H9V6zM9,8h6v1H9V8zM9,10h7v1H9V10zM9,12h5v1H9V12z"/>
+    <!-- Lápiz -->
+    <path
+        android:fillColor="@android:color/holo_orange_light"
+        android:pathData="M17,14l2,-2l1,1l-2,2l-1,-1zM16,15l-3,3v1h1l3,-3l-1,-1z"/>
+    <!-- Punta del lápiz -->
+    <path
+        android:fillColor="@android:color/black"
+        android:pathData="M19,12l1,1l-1,1l-1,-1l1,-1z"/>
+</vector>
